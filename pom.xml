@@ -28,8 +28,8 @@
   <scm>
     <connection>scm:git:git@github.com:HalBuilder/halbuilder-core.git</connection>
     <developerConnection>scm:git:git@github.com:HalBuilder/halbuilder-core.git</developerConnection>
+    <url>http://www.gotohal.net</url>
     <tag>HEAD</tag>
-    <url>http://gotohal.net</url>
   </scm>
   <distributionManagement>
     <repository>
